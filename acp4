@@ -1,0 +1,24 @@
+# Assignment: BinaryToDecimal
+# Convert binary number (0s and 1s) to decimal
+
+def binary_to_decimal(binary):
+    decimal = 0
+    power = 0
+
+    while binary > 0:
+        last_digit = binary % 10
+        decimal = decimal + (last_digit * (2 ** power))
+        power += 1
+        binary = binary // 10
+
+    return decimal
+
+
+# Taking input
+binary_number = int(input("Enter a binary number: "))
+
+# Conversion
+result = binary_to_decimal(binary_number)
+
+# Output
+print("Decimal value:", result)
